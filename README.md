@@ -111,8 +111,7 @@ In this assignment, we successfully developed a Support Vector Machine (SVM) cla
 ```
 c:/AI ML projects/ASSIGNMENT LIST/Assignment 6/
 ├── Assignment-6.ipynb    # Publication-ready Jupyter Notebook with code & visualizations
-├── README.md             # Complete project documentation and submission report
-└── confusion_matrix.png  # Generated Seaborn confusion matrix plot image
+└── README.md             # Complete project documentation and submission report
 ```
 
 ---
