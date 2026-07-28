@@ -45,13 +45,13 @@ The project relies on standard data science and machine learning libraries:
 The machine learning workflow follows a systematic 5-task pipeline:
 
 ```mermaid
-graph TD
-    A[Open-Meteo API] -->|HTTP GET Request| B[Raw JSON Data]
-    B -->|Pandas Dataframe| C[Data Preprocessing]
-    C -->|Target Definition| D[Weather_Class: Warm vs Cool]
-    D -->|80-20 Train-Test Split| E[StandardScaler]
-    E -->|Normalized Features| F[SVM Classifier - RBF Kernel]
-    F -->|Predictions| G[Evaluation & Confusion Matrix]
+flowchart TD
+    A["Open-Meteo API"] -->|"HTTP GET Request"| B["Raw JSON Data"]
+    B -->|"Pandas DataFrame"| C["Data Preprocessing"]
+    C -->|"Target Mapping"| D["Weather Class"]
+    D -->|"StandardScaler"| E["Feature Normalization"]
+    E -->|"RBF Kernel"| F["SVM Classifier"]
+    F -->|"Metrics"| G["Model Evaluation"]
 ```
 
 ### Step 1: Data Collection and Understanding
